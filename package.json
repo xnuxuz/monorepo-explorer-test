@@ -1,0 +1,25 @@
+{
+  "name": "explorer-app",
+  "private": true,
+  "packageManager": "bun@1.3.13",
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "build": "PATH=$HOME/.bun/bin:$PATH turbo run build",
+    "dev": "PATH=$HOME/.bun/bin:$PATH turbo run dev --parallel",
+    "dev:backend": "PATH=$HOME/.bun/bin:$PATH turbo run dev --filter=backend",
+    "dev:frontend": "PATH=$HOME/.bun/bin:$PATH turbo run dev --filter=frontend",
+    "test": "PATH=$HOME/.bun/bin:$PATH turbo run test",
+    "typecheck": "PATH=$HOME/.bun/bin:$PATH turbo run typecheck"
+  },
+  "dependencies": {
+    "shared-types": "workspace:*",
+    "drizzle-orm": "^0.45.2",
+    "pg": "^8.20.0"
+  },
+  "devDependencies": {
+    "turbo": "^2.9.8"
+  }
+}

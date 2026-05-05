@@ -1,0 +1,17 @@
+{
+  "name": "shared-types",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "bun tsc -p tsconfig.json --noEmit",
+    "typecheck": "bun tsc -p tsconfig.json --noEmit",
+    "test": "echo \"No tests configured for shared-types\""
+  },
+  "types": "./src/index.ts",
+  "exports": {
+    ".": "./src/index.ts",
+    "./file": "./src/file.ts",
+    "./folder": "./src/folder.ts"
+  }
+}
